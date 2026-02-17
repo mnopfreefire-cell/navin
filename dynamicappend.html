@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice</title>
+    <style>
+        #d1
+        {
+            border: 2px dotted black;
+            width: 800px;
+            height: 400px;
+            margin: auto;
+            text-align: center;
+        }
+        #d1 tr{
+            margin: 10px;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <table id="d1" border="1">
+    </table>
+</body>
+<script>
+const heroines = [
+    { name: "Samantha Ruth Prabhu", firstMovie: "Gautham Menon's Ye Maaya Chesave", birthPlace: "Chennai, Tamil Nadu" },
+    { name: "Anushka Shetty", firstMovie: "Super", birthPlace: "Bangalore, Karnataka" },
+    { name: "Kajal Aggarwal", firstMovie: "Lakshmi Kalyanam", birthPlace: "Mumbai, Maharashtra" },
+    { name: "Tamannaah Bhatia", firstMovie: "Chand Sa Roshan", birthPlace: "Bangalore, Karnataka" },
+    { name: "Rashmika Mandanna", firstMovie: "Kirik Party", birthPlace: "Kodagu, Karnataka" },
+    { name: "Pragya Jaiswal", firstMovie: "Chandrudu", birthPlace: "Delhi" },
+    { name: "Raashi Khanna", firstMovie: "Oohalu Gusagusalade", birthPlace: "Delhi" }
+];
+
+
+
+heroines.forEach(function(h)
+{
+    var Hname = document.createElement("tr");
+    Hname.innerHTML = `<th>${h.name}</th>
+                       <td>${h.firstMovie}</th>
+                       <td>${h.birthPlace}</th>`;
+    document.getElementById("d1").appendChild(Hname);
+})
+
+</script>
+</html>
